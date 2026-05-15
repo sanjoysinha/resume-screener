@@ -12,6 +12,7 @@ env:
   ECS_CLUSTER:     ${{ secrets.ECS_CLUSTER }}       # e.g. resume-screener-cluster
   ECS_SERVICE:     ${{ secrets.ECS_SERVICE }}       # e.g. resume-screener-service
   CONTAINER_NAME:  resume-screener-api
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true          # suppress Node.js 20 warnings
 
 # ── Job 1: Test ────────────────────────────────────────────────────────────────
 jobs:
@@ -100,12 +101,11 @@ jobs:
           aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
           aws-region:            ${{ env.AWS_REGION }}
 
-      - name: Download current ECS task definition
-        run: |
-          aws ecs describe-task-definition \
-            --task-definition ${{ env.CONTAINER_NAME }} \
-            --query taskDefinition \
-            > task-definition.json
+      # task-definition.json is committed in the repo — no need to download
+
+      - name: Login to Amazon ECR
+        id: login-ecr
+        uses: aws-actions/amazon-ecr-login@v2
 
       - name: Update task definition with new image
         id: task-def
@@ -113,7 +113,7 @@ jobs:
         with:
           task-definition: task-definition.json
           container-name:  ${{ env.CONTAINER_NAME }}
-          image:           ${{ needs.build-push.outputs.image }}
+          image:           ${{ steps.login-ecr.outputs.registry }}/${{ env.ECR_REPOSITORY }}:${{ github.sha }}
 
       - name: Deploy to ECS service
         uses: aws-actions/amazon-ecs-deploy-task-definition@v1
