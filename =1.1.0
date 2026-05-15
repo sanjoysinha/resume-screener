@@ -1,0 +1,9 @@
+Collecting python-docx
+  Obtaining dependency information for python-docx from https://files.pythonhosted.org/packages/d0/00/1e03a4989fa5795da308cd774f05b704ace555a70f9bf9d3be057b680bcf/python_docx-1.2.0-py3-none-any.whl.metadata
+  Downloading python_docx-1.2.0-py3-none-any.whl.metadata (2.0 kB)
+Requirement already satisfied: lxml>=3.1.0 in ./venv/lib/python3.9/site-packages (from python-docx) (6.1.0)
+Requirement already satisfied: typing_extensions>=4.9.0 in ./venv/lib/python3.9/site-packages (from python-docx) (4.15.0)
+Downloading python_docx-1.2.0-py3-none-any.whl (252 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 253.0/253.0 kB 2.0 MB/s eta 0:00:00
+Installing collected packages: python-docx
+Successfully installed python-docx-1.2.0

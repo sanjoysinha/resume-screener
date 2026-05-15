@@ -1,0 +1,26 @@
+Senior Machine Learning Engineer
+
+We are looking for a Senior Machine Learning Engineer to join our AI Platform team.
+You will design, build, and maintain ML pipelines from experimentation to production.
+
+Required:
+- 5 to 8 years of professional experience in software engineering or machine learning
+- Strong proficiency in Python and deep understanding of ML frameworks
+- Hands-on experience with PyTorch or TensorFlow
+- Experience with scikit-learn, pandas, numpy
+- Solid understanding of MLflow for experiment tracking
+- Proficiency with Docker and Kubernetes for containerised ML workloads
+- Experience with AWS or GCP cloud platforms
+- Strong knowledge of SQL and one NoSQL database (MongoDB or Redis)
+- Git version control and CI/CD pipelines
+- Familiarity with Apache Airflow for orchestrating ML workflows
+- Bachelor's degree in Computer Science, Mathematics, or a related field
+
+Preferred (nice to have):
+- Master's or PhD in Machine Learning, Statistics, or Computer Science
+- Experience with Hugging Face Transformers and LLM fine-tuning
+- Knowledge of Spark / PySpark for large-scale data processing
+- Familiarity with Kafka for real-time data streaming
+- Contributions to open-source ML projects
+- AWS Certified Machine Learning – Specialty certification
+- Experience with Snowflake or Databricks

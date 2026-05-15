@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.gitignore
+*.md
+*.log
+.env
+.DS_Store
+*.docx
+*.pdf
+results*.json
